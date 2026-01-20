@@ -1,0 +1,6 @@
+# Ticket Booking API
+
+Run:
+docker-compose up --build
+
+API: http://localhost:8000
